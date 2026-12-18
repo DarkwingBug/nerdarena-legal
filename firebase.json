@@ -1,0 +1,12 @@
+{
+  "hosting": {
+    "site": "nerdarena",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/.*/**",
+      "**/node_modules/**"
+    ]
+  }
+}
